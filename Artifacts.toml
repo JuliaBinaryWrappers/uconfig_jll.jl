@@ -1,0 +1,160 @@
+[[uconfig]]
+arch = "aarch64"
+git-tree-sha1 = "bf37613417a15b6afda12916094f2cb0a927079f"
+os = "macos"
+
+    [[uconfig.download]]
+    sha256 = "ff55a1403d4b3d23d5f6a5354b78a37668b306288b9638e44c954235a5e25835"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.aarch64-apple-darwin.tar.gz"
+[[uconfig]]
+arch = "aarch64"
+git-tree-sha1 = "9586bc2a955356d96c6b7e30e98d9e510b7d186b"
+libc = "glibc"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "ec09f994db98942954ef8e126c7716c74ef8ebd512cb34f521c87fc1581eb7e1"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.aarch64-linux-gnu.tar.gz"
+[[uconfig]]
+arch = "aarch64"
+git-tree-sha1 = "f6b14a686ac0679200f7527ff19f1c262dec0e7f"
+libc = "musl"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "3e4e001b8814fd8d40c083b8e7679249181c7793c0740ec1e02fe900439f98be"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.aarch64-linux-musl.tar.gz"
+[[uconfig]]
+arch = "aarch64"
+git-tree-sha1 = "793cce2fc672bde7a212797316d23ba61d0f82e1"
+os = "freebsd"
+
+    [[uconfig.download]]
+    sha256 = "d08cc5f58949490863683f8c328260810ca9003a33d2f95eb29040a28615d620"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.aarch64-unknown-freebsd.tar.gz"
+[[uconfig]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "dd3bcf80c7c2b19268275c1aa4dfef4188471904"
+libc = "glibc"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "cb37317840cb1c659ffd93e925e94684d2e5fdaa833f62ae34264761039ae685"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.armv6l-linux-gnueabihf.tar.gz"
+[[uconfig]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "5c6de42a975befaccc0f915e75b9390def230e72"
+libc = "musl"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "9d412e27f4b2fe47911c8baa90ef6e12bca915694c4d3a288a2e88a0da860fd6"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.armv6l-linux-musleabihf.tar.gz"
+[[uconfig]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "abed56fa546b3ef810e0d19f103ded7b47a5d2ef"
+libc = "glibc"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "752981aea72d4487c59c3981a016f560d9748150e7a86c3fefe86ef26232fc1b"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.armv7l-linux-gnueabihf.tar.gz"
+[[uconfig]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "454a396a34f45fd574fcce5a064d7b88fc5e9500"
+libc = "musl"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "3bb57feaf7c7c00973c4393ef14318e2edf175b424a5176363607b92f57a77bd"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.armv7l-linux-musleabihf.tar.gz"
+[[uconfig]]
+arch = "i686"
+git-tree-sha1 = "f901ad467928316bad9fc206ec0ed923b995b665"
+libc = "glibc"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "b66c71c0d7841352813f40ed203be13c392acb9b88b85220cb4260a00ceb76ba"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.i686-linux-gnu.tar.gz"
+[[uconfig]]
+arch = "i686"
+git-tree-sha1 = "93e10f741ed2c50f60df1b2d80f23e64805b5051"
+libc = "musl"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "d421bd4cc421ae295d0aa89965c4f98564f5dcbf2fee1446f579540a052a6c7b"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.i686-linux-musl.tar.gz"
+[[uconfig]]
+arch = "i686"
+git-tree-sha1 = "d607c48e8e37180418395f25d1d94fee936ec73c"
+os = "windows"
+
+    [[uconfig.download]]
+    sha256 = "fe10e7e8a2712fd354428ef078bf78baed76c2cd81090c9a0146989871adecae"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.i686-w64-mingw32.tar.gz"
+[[uconfig]]
+arch = "powerpc64le"
+git-tree-sha1 = "5f540f20920e1337ce65d0ab366ee8644ca6118b"
+libc = "glibc"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "819e2597b0fc0be321d61a507d6fcd43b09b3f74dbb08630dbae3db43316ac4a"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.powerpc64le-linux-gnu.tar.gz"
+[[uconfig]]
+arch = "riscv64"
+git-tree-sha1 = "2ced4b12eb310890b7112ef3108b279ac5d1fec3"
+libc = "glibc"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "1de80770f95afd89036b0be7d7f3d021dcb96f2cfbd52cd9340a8d9c2f5fc7a6"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.riscv64-linux-gnu.tar.gz"
+[[uconfig]]
+arch = "x86_64"
+git-tree-sha1 = "e4aa45954e20e49328d3b4c9a6a2980413b2892f"
+os = "macos"
+
+    [[uconfig.download]]
+    sha256 = "4b8a4ca68f07e6f6a2998bf446572cb8f6d1837bcffc14368baea9059371eb41"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.x86_64-apple-darwin.tar.gz"
+[[uconfig]]
+arch = "x86_64"
+git-tree-sha1 = "2a364fc87e34d1342fe2cdd9b6614a666c115cdb"
+libc = "glibc"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "02b35fa1aa41959a4a8c20fabae79d82131e61eace200e53225ea3842216ddf6"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.x86_64-linux-gnu.tar.gz"
+[[uconfig]]
+arch = "x86_64"
+git-tree-sha1 = "3d4381ae84518314293f6b9323b18a2f69832cd1"
+libc = "musl"
+os = "linux"
+
+    [[uconfig.download]]
+    sha256 = "6ecea41a9ff7a57bd9e1b4b1e6db7aa15335ae030b1e305acfc9385c68b3544f"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.x86_64-linux-musl.tar.gz"
+[[uconfig]]
+arch = "x86_64"
+git-tree-sha1 = "96989ba093007f3a5f4c10fce5920fbd218de3a1"
+os = "freebsd"
+
+    [[uconfig.download]]
+    sha256 = "a01e68dcf92d337cc4c7122f7311ffde31f4fc9df7426417197b2546263bc6a2"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.x86_64-unknown-freebsd.tar.gz"
+[[uconfig]]
+arch = "x86_64"
+git-tree-sha1 = "03c47af5b35c3d934b3c509940ee8a98f27b6dc7"
+os = "windows"
+
+    [[uconfig.download]]
+    sha256 = "a762d2ff4bf8c20408ed9f4aff025f586ae96092c0294a97856d052e8fef540b"
+    url = "https://github.com/JuliaBinaryWrappers/uconfig_jll.jl/releases/download/uconfig-v0.34.0+0/uconfig.v0.34.0.x86_64-w64-mingw32.tar.gz"
